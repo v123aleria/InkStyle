@@ -1,0 +1,84 @@
+.rouge-script-regular {
+  font-family: "Rouge Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+       :root {
+            --primary-color: #A65C4C;
+            --hover-color: #bd7363;
+            --text-color: #ffffff;
+            --bg-light: #f4f4f9;
+        }
+        /* Contenedor del logotipo */
+        .logo-container {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 50px;
+        }
+
+        /* Contenedor principal del menú */
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Estilo base de los botones */
+        .menu-btn {
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(166, 92, 76, 0.2);
+        }
+
+        /* Efecto Hover mejorado */
+        .menu-btn:hover {
+            background-color: var(--hover-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(166, 92, 76, 0.3);
+        }
+
+        /* Efecto al presionar (Active) */
+        .menu-btn:active {
+            transform: translateY(-1px);
+            box-shadow: 0 3px 6px rgba(166, 92, 76, 0.2);
+        }
+
+        /* Responsividad para móviles */
+        @media (max-width: 600px) {
+            .nav-container {
+                flex-direction: column;
+                width: 90%;
+                align-items: stretch;
+            }
+            
+            .menu-btn {
+                text-align: center;
+            }
+        }
